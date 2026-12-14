@@ -37,7 +37,7 @@ FetchContent_Declare(JUCE
 FetchContent_MakeAvailable(JUCE)
 
 juce_add_plugin(PrismSpiral
-    COMPANY_NAME            "PrismAudio"
+    COMPANY_NAME            "60cycle"
     PRODUCT_NAME            "Prism Spiral"
     BUNDLE_ID               "com.prismaudio.prismspiral"
     PLUGIN_MANUFACTURER_CODE Prsm
