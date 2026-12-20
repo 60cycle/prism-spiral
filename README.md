@@ -5,12 +5,12 @@
 **A playful pitch-shifting harmonizer with a magic feedback loop.**<br>
 Add harmonies, shimmer and detune, or send your sound into endless rising and falling spirals.
 
-[![Build](https://github.com/patrickiel/prism-spiral/actions/workflows/build.yml/badge.svg)](https://github.com/patrickiel/prism-spiral/actions/workflows/build.yml)
+[![Build](https://github.com/60cycle/prism-spiral/actions/workflows/build.yml/badge.svg)](https://github.com/60cycle/prism-spiral/actions/workflows/build.yml)
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-8A2BE2)
 ![Formats](https://img.shields.io/badge/formats-VST3%20%C2%B7%20AU%20%C2%B7%20LV2%20%C2%B7%20Standalone-ff69b4)
 [![License: AGPL v3](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
 
-**[Download](https://github.com/patrickiel/prism-spiral/releases/latest)** · [Install](#install) · [Controls](#controls) · [Build from source](#for-developers)
+**[Download](https://github.com/60cycle/prism-spiral/releases/latest)** · [Install](#install) · [Controls](#controls) · [Build from source](#for-developers)
 
 </div>
 
@@ -25,7 +25,7 @@ Add harmonies, shimmer and detune, or send your sound into endless rising and fa
 
 ## Download
 
-Get the latest version from the **[Releases page](https://github.com/patrickiel/prism-spiral/releases/latest)**.
+Get the latest version from the **[Releases page](https://github.com/60cycle/prism-spiral/releases/latest)**.
 Pick the zip for your system:
 
 - **Windows:** VST3, LV2 and Standalone app
