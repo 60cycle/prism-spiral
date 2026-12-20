@@ -5,6 +5,8 @@ version's section, and that section becomes the GitHub release notes.
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-20
+
 ### Changed
 - Prism Spiral is now published by 60 Cycle: your DAW lists it under "60 Cycle" instead of
   "PrismAudio". Your sessions, presets and settings carry over as they are.
